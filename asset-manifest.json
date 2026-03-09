@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/queens/static/css/main.bedb1002.css",
+    "main.js": "/queens/static/js/main.ed6914d5.js",
+    "static/js/453.0144c2f1.chunk.js": "/queens/static/js/453.0144c2f1.chunk.js",
+    "index.html": "/queens/index.html",
+    "main.bedb1002.css.map": "/queens/static/css/main.bedb1002.css.map",
+    "main.ed6914d5.js.map": "/queens/static/js/main.ed6914d5.js.map",
+    "453.0144c2f1.chunk.js.map": "/queens/static/js/453.0144c2f1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bedb1002.css",
+    "static/js/main.ed6914d5.js"
+  ]
+}
